@@ -5,12 +5,26 @@ Sorts finance emails into action, waiting, FYI and archive, and drafts replies f
 Part of the Finance Ops Skills Pack. Sample data is synthetic and the company is fictional.
 
 ## Principles
+
 1. Every number is checked against its source (bank statement, ledger, trial balance, tax portal).
 2. Anything that does not match is flagged to you, never silently fixed.
 3. Nothing is posted, paid, filed or sent without your sign-off.
 
-## Install
-Copy this folder to `~/.claude/skills/inbox-triage/` (Claude Code, all projects) or `<project>/.claude/skills/inbox-triage/`. For a Claude Project, upload `SKILL.md` as project knowledge. Open `SKILL.md` for inputs, steps, checks, flags and the sign-off point.
+## How to use it
+**1. Get it.** Click the green **Code** button, then **Download ZIP** and unzip it, or run `git clone`.
+
+**2. Choose where to use it.**
+- **Claude Project (easiest):** create a Project, upload `SKILL.md` as project knowledge, then ask in plain words.
+- **Claude Code:** copy this folder to `~/.claude/skills/inbox-triage/` (all projects) or `<your project>/.claude/skills/inbox-triage/` (one project). The folder must be named `inbox-triage` and contain `SKILL.md`. Claude uses it automatically when you ask for the task.
+- **Claude app skills upload:** zip the folder so `inbox-triage/SKILL.md` is inside the zip, then upload it under Settings, Skills.
+
+**3. Ask for the task.** Attach your files and try prompts like:
+- "Sort these finance emails into action, waiting, FYI and archive, and draft replies for me to approve."
+- "Flag anything that looks like a payment or bank-details risk."
+
+**4. Review and approve.** The skill lists every mismatch in a table (item, amount, reason, suggested action) and stops at its sign-off point. Nothing is posted, paid, filed or sent until you approve it.
+
+**Your data:** keep your files on your own machine and check every flag yourself. Tax and accounting treatment depends on your circumstances, so confirm judgements with a qualified adviser where needed.
 
 ## About the author
 Financial Reporting Manager (AFA, ICMAP) with seven years in financial reporting, FP&A, month-end close, VAT and Power BI.
